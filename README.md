@@ -38,7 +38,7 @@ Data Visualization: Power BI
 
 The PDF report includes several key analytical views:
 
-**Executive Summary :**High-level seat counts and majority status.
+**Executive Summary**: High-level seat counts and majority status.
 
 **Party Performance:** Detailed breakdown of vote shares and performance against previous elections.
 
